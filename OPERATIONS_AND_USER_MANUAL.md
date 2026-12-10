@@ -1,8 +1,8 @@
 # 넥서스원 PRO — 운영 · 사용 통합 매뉴얼 (`v34`)
 
 > **최종 개정일**: 2026-11-27 | **대상 버전**: `NexusOne PRO v34`  
-> **라이브 앱**: https://heebonpark.github.io/nx1-p7k9v3/  
-> **웹 매뉴얼(인쇄/PDF)**: https://heebonpark.github.io/nx1-p7k9v3/manual.html (`?mode=ops` 운영자 섹션 포함)
+> **라이브 앱**: https://seeplus0303.github.io/nx1-p7k9v3/  
+> **웹 매뉴얼(인쇄/PDF)**: https://seeplus0303.github.io/nx1-p7k9v3/manual.html (`?mode=ops` 운영자 섹션 포함)
 
 ---
 
@@ -38,7 +38,7 @@
 
 ### 2.1 마스터 기본모드 보호 원칙
 - 판매링크(`?lic=...`)를 열어 테스트해도 구매자 데이터는 `nx1_tenant_<ID>_*`로 완전 격리됩니다.
-- 기본 주소(`https://heebonpark.github.io/nx1-p7k9v3/` 또는 `?master=1`)로 이동하거나, 구매자 화면에서 `Ctrl+Shift+A` + 마스터 PIN 인증으로 언제든 **넥서스원 PRO 마스터 기본 모드**로 복귀할 수 있습니다.
+- 기본 주소(`https://seeplus0303.github.io/nx1-p7k9v3/` 또는 `?master=1`)로 이동하거나, 구매자 화면에서 `Ctrl+Shift+A` + 마스터 PIN 인증으로 언제든 **넥서스원 PRO 마스터 기본 모드**로 복귀할 수 있습니다.
 
 ### 2.2 7개 마스터 콘솔 탭 운영 절차
 1. **🚀 판매링크 발급**: 패키지(STANDARD 29만 / DELUXE 59만 / PREMIUM 119만 / ENTERPRISE 250만+), 고객사·고객명·연락처·이메일·주소·시설업종·판매일자·판매경로·사용기간(시작일~만료일)·입금/세금 정보·개별앱 노출 여부를 설정하고 **`✨ 판매 등록 + 서명 판매링크 발급·복사`** 클릭.
