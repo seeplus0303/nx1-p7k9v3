@@ -2,9 +2,9 @@
 
 **기업분석(12만 · 공시/추정매출 4.3만) · 공동주택/관공서 입찰(K-Bid급 투찰·A값·1,365조합·건설 1.2만) · 소상공인 상권지도(275만 · 브이월드 GIS) · 부동산 청약/분양/착공(홈레이더)** 4대 도메인을 단일 `AES-256-GCM` 암호화 볼트와 **멀티테넌트 SaaS 판매·운영 콘솔**로 통합한 프리미엄 PWA 플랫폼입니다.
 
-- **라이브 서비스**: https://heebonpark.github.io/nx1-p7k9v3/
-- **단독 웹 매뉴얼 (사용자용)**: https://heebonpark.github.io/nx1-p7k9v3/manual.html
-- **단독 웹 매뉴얼 (판매자 운영 포함)**: https://heebonpark.github.io/nx1-p7k9v3/manual.html?mode=ops
+- **라이브 서비스**: https://seeplus0303.github.io/nx1-p7k9v3/
+- **단독 웹 매뉴얼 (사용자용)**: https://seeplus0303.github.io/nx1-p7k9v3/manual.html
+- **단독 웹 매뉴얼 (판매자 운영 포함)**: https://seeplus0303.github.io/nx1-p7k9v3/manual.html?mode=ops
 - **상세 문서**: [OPERATIONS_AND_USER_MANUAL.md](./OPERATIONS_AND_USER_MANUAL.md)
 
 ## 핵심 기능 (`v34` 최신 기준)
